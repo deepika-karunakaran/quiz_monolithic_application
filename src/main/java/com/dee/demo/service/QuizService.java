@@ -9,9 +9,9 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
 
-import com.dee.demo.Exception.ResourceNotFoundException;
 import com.dee.demo.dao.QuestionRepository;
 import com.dee.demo.dao.QuizRepository;
+import com.dee.demo.exception.ResourceNotFoundException;
 import com.dee.demo.model.Question;
 import com.dee.demo.model.QuestionWrapper;
 import com.dee.demo.model.Quiz;

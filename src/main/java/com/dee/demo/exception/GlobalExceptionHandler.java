@@ -1,4 +1,4 @@
-package com.dee.demo.Exception;
+package com.dee.demo.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
